@@ -19,12 +19,12 @@ places = {
     ],
     "cafes": [
         {
-            "name": "Cafe A",
+            "name": "Merve Prafsayuz",
             "lat": 40.280,
             "lon": 69.625,
             "price": 10,
             "image": "https://via.placeholder.com/300",
-            "address": "Cafe A address"
+            "address": "pravsayuz avenue"
         },
         {
             "name": "Merve Rudaki",
